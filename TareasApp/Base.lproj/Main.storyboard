@@ -26,6 +26,9 @@
                                 <rect key="frame" x="24" y="271" width="345" height="35"/>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="filled" title="Agregar Tarea"/>
+                                <connections>
+                                    <action selector="btnAgregarTarea:" destination="BYZ-38-t0r" eventType="touchUpInside" id="PvY-wi-i2P"/>
+                                </connections>
                             </button>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Total de tareas: 0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JRw-F9-6MH">
                                 <rect key="frame" x="24" y="336" width="345" height="21"/>
@@ -82,6 +85,10 @@
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="Tyf-nO-XTe"/>
+                    <connections>
+                        <outlet property="lblResumen" destination="JRw-F9-6MH" id="LZG-Xe-hUG"/>
+                        <outlet property="tblTareas" destination="grZ-S0-163" id="LTP-GE-sfq"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
