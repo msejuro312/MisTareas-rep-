@@ -22,6 +22,7 @@ class TareasViewController: UIViewController {
     
     
     @IBAction func btnAgregarTarea(_ sender: UIButton) {
+        print("Boton agregar conectado")
     }
     
 }
