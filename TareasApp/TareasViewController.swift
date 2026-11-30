@@ -1,5 +1,5 @@
 //
-//  ViewController.swift
+//  TareasViewController.swift
 //  TareasApp
 //
 //  Created by Manuel on 30/11/26.
@@ -7,13 +7,8 @@
 
 import UIKit
 
-class ViewController: UIViewController {
-
+class TareasViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
-        // Do any additional setup after loading the view.
     }
-
-
 }
-
